@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Matislaganis: instrukcije iz matematike za osnovnu, srednju školu i fakultet, online i uživo.">
+  <title>Matislaganis | Instrukcije iz matematike</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Glavna navigacija">
+      <a class="brand" href="#pocetna">✦ Matislaganis</a>
+      <button class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false">☰ <span class="sr-only">Otvori meni</span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#instrukcije">Instrukcije</a><a href="#cjenovnik">Cjenovnik</a><a href="#o-nama">O nama</a><a href="#kontakt">Kontakt</a>
+        <a class="btn btn-small" href="#rezervacija">Rezerviši termin</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="pocetna">
+      <div class="container hero-grid">
+        <div><span class="eyebrow">MATEMATIKA BEZ STRESA ✨</span><h1>Matematika nikad nije bila <em>lakša!</em></h1>
+          <p>Individualne instrukcije iz matematike za osnovnu školu, srednju školu i fakultet. Online ili uživo, uz tempo prilagođen tebi.</p>
+          <div class="actions"><a class="btn" href="#rezervacija">Pošalji zahtjev za termin →</a><a class="btn btn-outline" href="#cjenovnik">Pogledaj cijene</a></div>
+          <div class="hero-tags"><span>✓ Individualan pristup</span><span>✓ Online i uživo</span><span>✓ Jasna objašnjenja</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="formula formula-one">a² + b² = c²</div><div class="big-symbol">∑</div><div class="formula formula-two">√64 = 8</div><div class="formula formula-three">π ≈ 3,14</div></div>
+      </div>
+    </section>
+    <section class="section" id="instrukcije"><div class="container"><span class="eyebrow">ZA SVAKI NIVO</span><h2>Instrukcije koje imaju smisla</h2><p class="section-intro">Bilo da trebaš obnoviti osnove, savladati novo gradivo ili se pripremiti za ispit, radimo korak po korak.</p><div class="cards" id="ponuda"></div></div></section>
+    <section class="section section-alt" id="cjenovnik"><div class="container"><span class="eyebrow">JASNO I TRANSPARENTNO</span><h2>Cjenovnik</h2><p class="section-intro">Cijene su po jednom času u trajanju od <strong>45 minuta</strong>.</p><div class="price-grid" id="cijene"></div><p class="fine-print">Instrukcije su dostupne online i uživo. Termin se dogovara nakon potvrde zahtjeva.</p></div></section>
+    <section class="section" id="o-nama"><div class="container about-grid"><div><span class="eyebrow">UPOZNAJ MATISLAGANIS</span><h2>Od „ne razumijem“ do „aha, jasno mi je!“</h2><p>Vjerujemo da se matematika najbolje uči uz strpljivo objašnjenje, praktične primjere i dovoljno prostora za pitanja.</p><p>Na instrukcijama se fokusiramo na gradivo koje ti pravi poteškoće, vježbamo zadatke i gradimo sigurnost za naredni test ili ispit.</p></div><div class="about-panel"><strong>Kako radimo?</strong><ol><li>Pošalješ zahtjev s gradivom koje želiš raditi.</li><li>Dogovorimo termin i način održavanja.</li><li>Radimo zadatke i objašnjavamo nejasnoće.</li></ol></div></div></section>
+    <section class="section section-alt" id="rezervacija"><div class="container form-layout"><div><span class="eyebrow">PRVI KORAK JE JEDNOSTAVAN</span><h2>Pošalji zahtjev za termin</h2><p>Popuni podatke i predloži termin koji ti odgovara. Zahtjev nije automatska potvrda rezervacije.</p><div class="notice"><strong>Važno:</strong> Slanje trenutno radi putem tvoje e-mail aplikacije. Nakon klika otvorit će se pripremljena poruka koju trebaš samostalno poslati. Ako e-mail adresa još nije podešena, prikazat će se upute.</div></div>
+      <form id="rezervacija-forma" class="form-card" novalidate>
+        <div class="form-row"><div class="field"><label for="ime">Ime i prezime *</label><input id="ime" name="ime" autocomplete="name" maxlength="100" required></div><div class="field"><label for="email">E-mail *</label><input id="email" name="email" type="email" autocomplete="email" maxlength="150" required></div></div>
+        <div class="form-row"><div class="field"><label for="telefon">Telefon (neobavezno)</label><input id="telefon" name="telefon" type="tel" autocomplete="tel" maxlength="35"></div><div class="field"><label for="nivo">Nivo obrazovanja *</label><select id="nivo" name="nivo" required><option value="">Odaberi nivo</option></select></div></div>
+        <div class="form-row"><div class="field"><label for="razred">Razred / godina studija *</label><input id="razred" name="razred" maxlength="60" placeholder="Npr. 8. razred ili 1. godina" required></div><div class="field"><label for="nacin">Način održavanja *</label><select id="nacin" name="nacin" required><option value="">Odaberi način</option><option>Online</option><option>Uživo</option></select></div></div>
+        <div class="form-row"><div class="field"><label for="datum">Željeni datum *</label><input id="datum" name="datum" type="date" required></div><div class="field"><label for="vrijeme">Željeno vrijeme *</label><input id="vrijeme" name="vrijeme" type="time" required></div></div>
+        <div class="field"><label for="napomena">Koje gradivo želiš raditi?</label><textarea id="napomena" name="napomena" rows="4" maxlength="800" placeholder="Npr. linearne jednačine, priprema za pismeni..."></textarea></div>
+        <label class="check"><input id="saglasnost" type="checkbox" required><span>Saglasan/na sam da se uneseni podaci koriste za odgovor na moj zahtjev. *</span></label>
+        <button class="btn btn-full" type="submit">Pripremi e-mail zahtjev →</button><p class="form-message" id="status" role="status" aria-live="polite"></p>
+        <div id="rezervacija-rezultat" class="result" hidden><p>Poruka je pripremljena. Ako se e-mail aplikacija nije otvorila, kopiraj tekst i pošalji ga na kontakt adresu kada bude objavljena.</p><label for="tekst-zahtjeva">Tekst zahtjeva</label><textarea id="tekst-zahtjeva" rows="10" readonly></textarea><button type="button" class="btn btn-outline" id="kopiraj">Kopiraj tekst</button></div>
+      </form></div></section>
+    <section class="section" id="kontakt"><div class="container contact"><span class="eyebrow">IMAŠ PITANJE?</span><h2>Kontaktiraj nas</h2><p>Za pitanja o instrukcijama i slobodnim terminima možeš nam se javiti putem kontakt adrese kada bude objavljena.</p><p id="kontakt-info" class="fine-print">Kontakt podaci bit će uskoro dostupni.</p><a class="btn btn-outline" href="#rezervacija">Pošalji upit za termin</a></div></section>
+  </main>
+  <footer><div class="container footer-inner"><span>✦ Matislaganis</span><span>© <span id="godina"></span> Matislaganis. Sva prava zadržana.</span></div></footer>
+</body>
+</html>
